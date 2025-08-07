@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #e5e0fcff, #f3d4cf);
+}
+
+header {
+  background-color: #220066;
+  color: white;
+  padding: 1em;
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 1em 0 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  padding: 0.5em;
+  transition: background 0.3s ease-in-out;
+}
+
+nav ul li a:hover {
+  background-color: #1400cc;
+  border-radius: 5px;
+}
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background-image: url('https://source.unsplash.com/1600x900/?hotel,resort');
+  background-size: cover;
+  color: white;
+}
+
+.hero .btn {
+  display: inline-block;
+  margin-top: 20px;
+  background-color: #007acc;
+  color: rgb(255, 255, 255);
+  padding: 10px 25px;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.hero .btn:hover {
+  transform: scale(1.1);
+}
+
+footer {
+  background-color: #003344;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 1em 0;
+}
